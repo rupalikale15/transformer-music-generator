@@ -1,0 +1,6 @@
+tensorflow==2.15
+music21
+numpy
+tqdm
+streamlit
+pygame
